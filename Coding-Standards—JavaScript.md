@@ -181,7 +181,7 @@ var handleClicks = function (event) {
         ? event.target.classList.toggle('clicked')
         : ''
 }
-clickable.addEventListener('click', clickHandler, false)
+clickable.addEventListener('click', handleClicks, false)
 ```
 
 **Incorrect**: 
