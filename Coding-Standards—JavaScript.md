@@ -1,14 +1,16 @@
 # Use Vanilla JavaScript
 
-JavaScript (also known as ECMAScript, or JS for short) is the language used to handle page events, respond to user inputs, and make the browser do lots of other really cool stuff.
+JavaScript (also known as ECMAScript, or JS for short) is a programming language used to handle page events, respond to user inputs, and make the browser do lots of other really cool stuff.
 
-Vanilla JavaScript normally refers to JS without relying on outside libraries jQuery or frameworks like Angular, ReactJS, or VueJS. In the case of the electronic _Manual_ it also means using JavaScript judiciously and to prioritize users with accessiblity issues and on connections with limited bandwidth.
+The term Vanilla JavaScript normally refers to JS written without relying on outside libraries like jQuery or lodash and frameworks like Angular, ReactJS, or VueJS. In the case of the electronic _Manual_ it also means using JavaScript judiciously. For this project, VanillaJS prioritizes users with accessiblity issues, those on connections with limited bandwidth, and those restricted to older browsers or smaller screens. The good news is that well-written VanillaJS is also faster, lighter, and easier to maintain.
 
 Learn more about JavaScript from the [Mozilla Developer Network][mdn-js].
 
+Learn VanillaJS tips and tricks from Christ Ferdinandi’s https://gomakethings.com/.
+
 ## Functional Programming
 
-Write short, anonymous functions. Declare them as variables with names that describe what they do. Favor functions with an explicit `return`. Utilize closures. Prefer pure functions. Make them independent when possible. Make them modular. Abstract the code base as the need arises, not before. Avoid optimizing too early. And do not, under any circumstances, write classes. This is JavaScript, not Java.
+Write short, anonymous functions. Declare them as variables with names that describe what they do. Favor functions with an explicit `return` statement. Utilize closures. Prefer pure functions. Make them independent when possible. Make them modular. Abstract the code base as the need arises, not before. Avoid optimizing too early. And do not, under any circumstances, write classes. This is JavaScript, not Java.
 
 **Correct**: 
 ```js
@@ -28,7 +30,7 @@ Learn more about functional JavaScript from a brief series by [James Sinclair][f
 
 ## ES5 versus ES6+ Conventions
 
-Use the latest ECMASCript conventions only when they can be [polyfilled][vanillajs-polyfills]. Otherwise, use ES5. Do not transpile ES6 with tools like Babel.
+Use the latest ECMAScript conventions only when they can be [polyfilled][vanillajs-polyfills]. Otherwise, use ES5. Do not transpile ES6 with tools like Babel for client-side use.
 
 For information about what can and cannot be polyfilled from ES6, see Christ Ferdinandi’s [VanillaJS Toolkit][vanillajs-toolkit].
 
@@ -37,7 +39,7 @@ For information about what can and cannot be polyfilled from ES6, see Christ Fer
 * Strict Mode [`'use strict'`][mdn-strict-mode]
 * `var`
 * `document.getElementById()` for HTML `id` attribute values, but `document.querySelector()` and `document.querySelectorAll()` for classes and other selector parameters
-* IIFEs for independent scripts
+* Immidiately Invoked Function Expressions (IIFEs) for properly scoped independent scripts
 * Revealing Module Pattern for custom helper libraries
 * Revealing Constructor Pattern for custom plugins
 * `Array.forEach()` and `NodeList.forEach()`
@@ -47,23 +49,25 @@ For information about what can and cannot be polyfilled from ES6, see Christ Fer
 ### Do NOT Use
 
 * `const` or `let`
-* `document.querySelector()` when you could use `document.GetElementById()`
-* ES6 modules or Univeral Module Declarations
+* `document.querySelector()` when you could more effectively use `document.GetElementById()`
+* ES6 modules or Universal Module Declarations
 * Arrow functions `=>`
 * The `...` spread operator
 * `for` or `for` ... `in` loops
 * Template literals (e.g `${string}`)
-* Keyword `this` (if you’re tempted to, remember the electronic _Manual_ is a community project with users of varying skill levels)
+* Keyword `this` (if you’re tempted, remember the electronic _Manual_ is a community project with users of varying skill levels)
 
 Much of ES6 is powerful and vibrant. But because the JavaScript for the electronic _Manual_ runs in the client (i.e. browser) instead of on the server (like a Node.js app), ensuring a performant experience for users restricted to older browsers takes priority.
 
-Learn more about backward-compatible JavaScript from Chris Ferdinandi’s [VanillaJS Toolkit Reference][vanillajs-reference].
+Learn more about backward-compatible, Vanilla JavaScript from Chris Ferdinandi’s [VanillaJS Toolkit Reference][vanillajs-reference].
 
 ## Semicolons
 
 Embrace JavaScript’s automatic semicolon insertion.
 
-Omit semicolons whenever optional. In other words, don’t begin a line with an opening parenthesis, square bracket, or the arithmetic operators `/`, `+`, of `-`. And if you must, then prepend such a line with a semicolon. Otherwise, do not attach semicolons to the end of variable declarations, conditionals, or function statements.
+Omit semicolons whenever optional. (You probably inadvertently omit more optional semicolons than you think.)
+
+In other words, don’t begin a line with an opening parenthesis, square bracket, or the any of the arithmetic operators `/`, `+`, of `-`. And if you must, then prepend such a line with a semicolon. In any case, do not attach semicolons to the end of variable declarations, conditionals, or function statements.
 
 ## Spacing
 
@@ -71,9 +75,9 @@ Indent with four spaces, not tabs.
 
 Remove whitespace at the end of lines and files.
 
-Individual lines should be shorter than 80 columns, but never longer 120 columns. If indentation inhibits polite line length, consider migrating the code block to a separate function.
+Individual lines should aim to be shorter than 80 columns, and never longer 120 columns. If indentation inhibits polite line length, consider migrating the code block to a separate function.
 
-Put spaces around all operators. Especially for longer ternary conditionals, move the `?` and `:` conditionals to separate lines.
+Put spaces around all operators. Especially for longer ternary statements, move the `?` and `:` conditionals to separate lines.
 
 **Correct**: 
 ```js
