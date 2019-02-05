@@ -10,13 +10,11 @@ Official [Hugo documentation][hugo-docs] outlines how to [create a theme][creati
 
 ### File Structure
 
-### 
-
-## HTML
+# HTML
 
 Learn more about HTML from the [Mozilla Developer Network][mdn-html]
 
-### Symantic Markup
+## Symantic Markup
 
 Avoid using `<div>` tags when a sematic HTML5 element is available, like `<header>`, `<main>`, `<nav>`, `<article>`, `<section>`, `<aside>`, or `<footer>`.
 
@@ -24,9 +22,9 @@ Similarly, only use elements for their intended purpose.
 
 Alternate nesting `<article>` and `<section>` tags to preserve the implicit outline structure.
 
-### Self-Closing Elements
+## Self-Closing Elements
 
-Forego the trailing slash on self-closing elements.
+Forego the trailing slash for self-closing elements.
 
 **Correct**: 
 ```html
@@ -38,7 +36,7 @@ Forego the trailing slash on self-closing elements.
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 ```
 
-### Attributes and Tags
+## Attributes and Tags
 
 Use the HTML5 doctype
 **Correct**: 
@@ -53,7 +51,7 @@ Use the HTML5 doctype
 
 Only use valid HTML elements. All tags should be written in lowercase.
 
-### Quotes and Text Separators Within Values
+## Quotes and Text Separators Within Values
 
 Use double quotes `"` `"` for HTML attributes.
 
@@ -73,7 +71,7 @@ When an attribute value is represented by two or more words, use an underscore `
 <header id=site-header class=site_header>
 ```
 
-### Indentation and Line Length
+## Indentation and Line Length
 
 Indentation should follow the DOM tree. Use four spaces, not tab characters.
 
