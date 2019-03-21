@@ -174,7 +174,7 @@ var handleClicks = function (event) {
     if(!event.target.classList.contains('clickable')) return
     return event.target.classList.toggle('clicked')
 }
-document.addEventListener('click', clickHandler, false)
+document.addEventListener('click', handleClicks, false)
 ```
 
 **Acceptable**: 
